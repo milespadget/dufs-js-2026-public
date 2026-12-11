@@ -1,0 +1,3 @@
+[submodule "vendor/dufs-sim"]
+	path = vendor/dufs-sim
+	url = https://github.com/FoxHenderson/DUFS-trading-simulator-2026.git
